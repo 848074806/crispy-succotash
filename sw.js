@@ -1,6 +1,5 @@
-const CACHE_NAME = 'ledger-workstation-pwa-v3';
+const CACHE_NAME = 'ledger-workstation-pwa-v4';
 const PRECACHE_URLS = [
-  './',
   './index.html',
   './manifest.webmanifest',
   './icons/icon.svg'
